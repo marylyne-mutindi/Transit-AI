@@ -542,7 +542,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Authors
 
-- **Marylyne Mutindi** - Initial work
+- **Marylyne Mutindi** and *Martin Mbithi*
 
 ## 📧 Support
 
@@ -572,5 +572,5 @@ For questions, issues, or suggestions:
 
 ---
 
-**Last Updated**: May 2024
+**Last Updated**: May 2026
 **Version**: 1.0.0
