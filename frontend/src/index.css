@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #020617;
+}
+
+/* Debug helper to verify Tailwind output. Remove after verification. */
+.tailwind-debug {
+  background-color: #10b981; /* emerald-400 */
+  color: #0f172a; /* slate-950 */
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.5rem;
+  position: fixed;
+  bottom: 0.75rem;
+  right: 0.75rem;
+  z-index: 9999;
+}
